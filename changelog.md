@@ -1,6 +1,5 @@
-# Nocturne v0.12.0-beta.4
+# Nocturne v0.12.0-beta.5
 
-- Autostart waits for Android to provide a usable route and retries failed starts.
-- Home shows the interactive TPROXY, Router, and Split Mobile Chain topology.
-- Rules groups AI domains by service with editable membership and Exit or General routing.
-- KernelSU WebUI uses edge-to-edge insets and a compact Apps toolbar.
+- WebUI uses a compact OLED terminal layout with a shared connection menu.
+- Topology shows flow distribution and deduplicated destinations beside the live route graph.
+- Monitor includes compact throughput, process and diagnostics panels, plus Flows, Logs and Updates tabs.
