@@ -1,5 +1,5 @@
-# Nocturne v0.12.0-beta.5
+# Nocturne v0.12.0-beta.6
 
-- WebUI uses a compact OLED terminal layout with a shared connection menu.
-- Topology shows flow distribution and deduplicated destinations beside the live route graph.
-- Monitor includes compact throughput, process and diagnostics panels, plus Flows, Logs and Updates tabs.
+- Topology uses a single row of egress nodes with compact DNS and reject branches.
+- Monitor summarizes audit results and exposes all checks in a collapsible section.
+- Flow and inspector domains stay on a single line and retain their full text.
