@@ -1,4 +1,4 @@
-# Nocturne v0.13.0-alpha.6
+# Nocturne v0.14.0-alpha.1
 
-- Server scanning reports Gateway and transport errors and stops after three consecutive countries fail before probes.
-- When a direct Gateway request fails at the transport layer, the scanner can use the active SOCKS5 tunnel without changing the probe paths.
+- Import HTTPS subscriptions containing Xray JSON or VLESS links.
+- Scan saved nodes locally, compare latency and select a working server.
