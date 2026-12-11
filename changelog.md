@@ -1,4 +1,4 @@
-# Nocturne v0.14.0-alpha.1
+# Nocturne v0.14.0-alpha.2
 
-- Import HTTPS subscriptions containing Xray JSON or VLESS links.
-- Scan saved nodes locally, compare latency and select a working server.
+- Enabling RU Bypass also enables GeoSite, GeoIP and domain exclusions.
+- WebUI adds a full-screen manual config editor, searchable server picker and contextual Monitor controls.
