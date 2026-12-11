@@ -1,4 +1,4 @@
-# Nocturne v0.13.0-alpha.5
+# Nocturne v0.13.0-alpha.6
 
-- Monitor combines the full diagnostic checks under Audit.
-- Servers probes Amnezia subscription locations one at a time using the existing device identity, with a cooldown and cached results.
+- Server scanning reports Gateway and transport errors and stops after three consecutive countries fail before probes.
+- When a direct Gateway request fails at the transport layer, the scanner can use the active SOCKS5 tunnel without changing the probe paths.
