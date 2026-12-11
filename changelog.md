@@ -1,5 +1,5 @@
-# Nocturne v0.12.0-rc.2
+# Nocturne v0.13.0-alpha.1
 
-- Split Mobile Chain keeps its own Exit profile when Wi-Fi switches engines.
-- Apps support OFF, SMART, and EXIT by UID, preserve row positions during edits, and refresh installed packages and icons.
-- Deep Audit allows regional DNS resolver locations and flags Russia or the direct ISP country.
+- Mobile Chain can fall back to a one-hop tunnel, and subscription refresh tests the fresh alternate before discarding the update.
+- Tunnel settings and subscription refresh work in STANDBY.
+- The terminal WebUI follows the system light or dark theme and can restore the last healthy backup from Updates.
