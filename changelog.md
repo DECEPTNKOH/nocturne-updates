@@ -1,4 +1,5 @@
-# Nocturne v0.14.0-alpha.2
+# Nocturne v0.14.0-alpha.3
 
-- Enabling RU Bypass also enables GeoSite, GeoIP and domain exclusions.
-- WebUI adds a full-screen manual config editor, searchable server picker and contextual Monitor controls.
+- Disable Xray access logs and bound daemon and engine log files to 256 KiB each.
+- Set Go heap and GC targets for engine processes.
+- Check tunnel health every five minutes during idle, retaining reactive checks and the active cadence.
