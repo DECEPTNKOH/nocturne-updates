@@ -1,5 +1,4 @@
-# Nocturne v0.14.0-alpha.3
+# Nocturne v0.14.0-alpha.4
 
-- Disable Xray access logs and bound daemon and engine log files to 256 KiB each.
-- Set Go heap and GC targets for engine processes.
-- Check tunnel health every five minutes during idle, retaining reactive checks and the active cadence.
+- Scan servers in parallel using one temporary Xray process per batch.
+- Exclude subscription separators and informational entries from server lists.
