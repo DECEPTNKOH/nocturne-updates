@@ -1,5 +1,5 @@
-# Nocturne v0.13.0-alpha.2
+# Nocturne v0.13.0-alpha.3
 
-- Subscription and WireProxy now preserve native AWG obfuscation, including full-size CPS packets.
-- EXIT bypasses the DNS interception path and rejects QUIC and DoQ before TCP fallback.
-- The terminal WebUI has an expanded manual editor, searchable country pickers and compact Monitor actions.
+- WireProxy sends all five CPS fields using explicit UAPI keys. CI tests the driver's stored state and verifies the keys in the packaged ARM64 binary.
+- Subscription refresh rejects the obsolete CPS template and keeps the native AWG profile intact.
+- WebUI is restored to the v0.13.0-alpha.1 layout.
