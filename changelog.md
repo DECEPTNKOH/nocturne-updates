@@ -1,5 +1,5 @@
-# Nocturne v0.12.0-beta.6
+# Nocturne v0.12.0-rc.1
 
-- Topology uses a single row of egress nodes with compact DNS and reject branches.
-- Monitor summarizes audit results and exposes all checks in a collapsible section.
-- Flow and inspector domains stay on a single line and retain their full text.
+- TCP relay deadlines release sockets and pipes after half-close, first-response stalls, or idle periods.
+- The tunnel watchdog confirms probe failures before switching engines.
+- The process audit reports socket and pipe counts against the actual soft open-file limit.
