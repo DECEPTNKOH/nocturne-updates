@@ -1,5 +1,5 @@
-# Nocturne v0.12.0-rc.1
+# Nocturne v0.12.0-rc.2
 
-- TCP relay deadlines release sockets and pipes after half-close, first-response stalls, or idle periods.
-- The tunnel watchdog confirms probe failures before switching engines.
-- The process audit reports socket and pipe counts against the actual soft open-file limit.
+- Split Mobile Chain keeps its own Exit profile when Wi-Fi switches engines.
+- Apps support OFF, SMART, and EXIT by UID, preserve row positions during edits, and refresh installed packages and icons.
+- Deep Audit allows regional DNS resolver locations and flags Russia or the direct ISP country.
