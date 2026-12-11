@@ -1,4 +1,4 @@
-# Nocturne v0.14.0-alpha.4
+# Nocturne v0.14.0-alpha.5
 
-- Scan servers in parallel using one temporary Xray process per batch.
-- Exclude subscription separators and informational entries from server lists.
+- Enable TCP Fast Open and tune keepalive for Xray outbounds and dialer hops.
+- Remove redundant EXIT UID matches from the SMART route while preserving IPv4 and IPv6 filtering.
