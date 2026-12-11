@@ -1,5 +1,4 @@
-# Nocturne v0.13.0-alpha.4
+# Nocturne v0.13.0-alpha.5
 
-- Subscription refresh caches both fetched protocols when Xray remains active.
-- Greenland's server-provided CPS is preserved.
-- PROTO shows the active engine and reports the reason when the requested switch fails.
+- Monitor combines the full diagnostic checks under Audit.
+- Servers probes Amnezia subscription locations one at a time using the existing device identity, with a cooldown and cached results.
